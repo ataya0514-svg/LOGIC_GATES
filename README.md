@@ -12,3 +12,6 @@ Made as the final project in IS1500 Computer Organization and Components at KTH 
 1 This game is written for a specific hardware that is the DE 10 lite board. 
 2 You'll need curtain certain intel "tools" and drivers in order compile the file into the board. 
 3 It is necessary to mention that some of the files that we used in order to create the game we're not created by us but given to us so that we focus on our game projects. These files are helpful when debugging the code and necessary to run the code for now. Unfortunately I can not publish these files here but I will soon publish equivalent files to run it. 
+
+#Future plan 
+They're no future plans for this project.
